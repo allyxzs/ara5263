@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e3a8a"/><stop offset="1" stop-color="#0284c7"/></linearGradient></defs>
+  <rect width="1200" height="300" fill="url(#g)"/>
+  <circle cx="1050" cy="70" r="90" fill="#e0f2fe" opacity="0.35"/>
+  <text x="60" y="130" font-family="sans-serif" font-size="72" font-weight="bold" fill="#ffffff">ARA 5263</text>
+  <text x="62" y="190" font-family="sans-serif" font-size="36" fill="#e0f2fe">Guide · Sustainable Urban Gardens</text>
+  <text x="62" y="240" font-family="sans-serif" font-size="24" fill="#bae6fd">Crystal core · local-first · EN/PT/ES</text>
+</svg>
